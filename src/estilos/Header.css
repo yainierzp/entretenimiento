@@ -1,0 +1,113 @@
+.headercontiene {
+  display: grid;
+}
+.delheader1 {
+  background-color: rgb(5, 131, 234);
+  color: white;
+  padding-top: 0.01px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.delheader1 h1 {
+  margin-left: 25px;
+}
+.delheader2 {
+  background-color: rgb(19, 1, 1);
+  color: white;
+  /* padding-top: 0.1cm; */
+}
+.delheader2 h2 {
+  margin-left: 25px;
+}
+.derecha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 25px;
+  text-align: center;
+}
+.inter {
+  margin-right: 25px;
+}
+.inter a {
+  color: white;
+}
+.delb button {
+  align-items: center;
+  padding: 5px;
+  background-color: rgba(10, 10, 10, 0.884);
+  color: white;
+}
+.peliculas {
+  display: flex;
+  /* flex-direction: column; */
+  background-image: url("/src/imagenes/backgroundNotFound.png");
+  /* background-size: cover; */
+  background-position: center;
+  height: 50vh;
+  width: 15rem;
+  justify-content: center;
+  border-radius: 10%;
+  border-width: 03px;
+  border-color: rgb(38, 4, 54);
+  border-style: solid;
+}
+
+.peliculas h1 {
+  display: flex;
+  color: rgb(35, 35, 212);
+  align-items: center;
+}
+.conpeliculas a {
+  display: flex;
+  margin-top: 002%;
+  align-items: center;
+  justify-content: center;
+}
+.conpeliculas p:hover {
+  color: rgb(62, 46, 241);
+  cursor: pointer;
+}
+.conserie a {
+  display: flex;
+  margin-top: 002%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10%;
+}
+.conserie p:hover {
+  color: rgb(62, 46, 241);
+  cursor: pointer;
+}
+.serie {
+  display: flex;
+  /* flex-direction: column; */
+  background-image: url("/src/imagenes/moviesBackground.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 50vh;
+  width: 15rem;
+  justify-content: center;
+  border-radius: 10%;
+  border-width: 03px;
+  border-color: rgb(38, 4, 54);
+  border-style: solid;
+}
+.serie h1 {
+  display: flex;
+  color: rgb(35, 35, 212);
+  align-items: center;
+}
+.bloques {
+  margin-top: 50px;
+  margin-right: 50%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.parrafos {
+  margin-right: 50%;
+  display: flex;
+  justify-content: center;
+}
